@@ -2,6 +2,10 @@
 
 An MCP (Model Context Protocol) server that provides access to the Freesound API, enabling AI assistants to search, analyze, and retrieve information about audio samples from Freesound.org.
 
+<a href="https://glama.ai/mcp/servers/@timjrobinson/FreesoundMCPServer">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@timjrobinson/FreesoundMCPServer/badge" alt="Freesound Server MCP server" />
+</a>
+
 ## Prerequisites
 
 - Node.js 16 or higher
